@@ -1,0 +1,6 @@
+# estate-sot: byte-exact repo - never apply EOL conversion.
+# `git clone` does not carry repo-local core.autocrlf=false, and this machine's
+# global core.autocrlf=true would otherwise materialise CRLF in any fresh clone,
+# which made byte-exactness certificates report false drift (measured 2026-11-14).
+# The guarantee travels in-band, in this file, not in local config.
+* -text
